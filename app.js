@@ -527,7 +527,7 @@ async function registerSW() {
 
 // ─── BOOT ─────────────────────────────────────────────────────────────────────
 window.addEventListener('DOMContentLoaded', async () => {
-  await registerSW();
+  registerSW();
 
   // Auto-schedule if already granted
   if (Notification.permission === 'granted') {
